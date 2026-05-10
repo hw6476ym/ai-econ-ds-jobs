@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AI Jobs for Econ + DS Grad Students (US)</title>
+<meta name="description" content="A curated hub of AI / ML / data-science / AI-policy job links for someone with an Economics + Data Science background, US grad-student level. Each link runs a fresh search on the destination board." />
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14181d;
+    --panel-2: #1a1f26;
+    --line: #262d36;
+    --text: #e7ecf2;
+    --muted: #98a2b3;
+    --accent: #7cc4ff;
+    --accent-2: #b388ff;
+    --good: #6ee7b7;
+    --warn: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text); background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px; }
+  header {
+    display: flex; flex-direction: column; gap: 12px;
+    padding: 28px 0 20px; border-bottom: 1px solid var(--line);
+  }
+  h1 { font-size: 28px; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); font-size: 15px; max-width: 780px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .badge {
+    background: var(--panel); border: 1px solid var(--line);
+    padding: 4px 10px; border-radius: 999px; font-size: 13px; color: var(--muted);
+  }
+  .badge.accent { color: var(--accent); border-color: #2a4a66; }
+
+  nav.toc {
+    margin: 24px 0 8px; padding: 14px 16px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    display: flex; flex-wrap: wrap; gap: 8px 14px;
+  }
+  nav.toc a { color: var(--text); font-size: 14px; }
+  nav.toc a::before { content: "→ "; color: var(--accent); }
+
+  section { margin-top: 36px; }
+  section h2 {
+    font-size: 20px; margin: 0 0 4px; letter-spacing: -0.01em;
+  }
+  section .lede { color: var(--muted); font-size: 14px; margin: 0 0 14px; max-width: 780px; }
+
+  .grid {
+    display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    transition: border-color .15s, transform .15s;
+  }
+  .card:hover { border-color: #3a4654; }
+  .card .title { font-weight: 600; font-size: 15px; }
+  .card .desc { color: var(--muted); font-size: 13px; line-height: 1.45; }
+  .card .links { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 6px; }
+  .card .links a { font-size: 13px; }
+  .card .tag {
+    display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: #1f2832; color: var(--muted); border: 1px solid var(--line);
+  }
+  .card .tag.hot { color: var(--good); border-color: #1f4a3a; background: #0e2018; }
+  .card .tag.policy { color: var(--accent-2); border-color: #3a2a52; background: #1a1126; }
+  .card .tag.fellow { color: var(--warn); border-color: #4a3a1a; background: #1f1810; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+  .pill {
+    display: inline-block; font-size: 13px; padding: 6px 12px; border-radius: 999px;
+    background: var(--panel-2); border: 1px solid var(--line); color: var(--text);
+  }
+  .pill:hover { background: #232a33; text-decoration: none; }
+
+  .note {
+    background: var(--panel-2); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 6px; padding: 12px 14px; color: var(--muted); font-size: 14px;
+    margin: 12px 0 0;
+  }
+
+  footer {
+    margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>AI Jobs for Econ + DS Grad Students (US)</h1>
+  <p class="sub">
+    A curated jump-pad to the AI / ML / data-science / AI-policy roles that actually fit an
+    <strong>Economics + Data Science</strong> background, scoped to the <strong>US</strong> and
+    <strong>grad-student / new-grad</strong> level. Each link runs a fresh search on the destination
+    board — no stale snapshots.
+  </p>
+  <div class="badges">
+    <span class="badge accent">Profile: Econ + DS, US, grad student</span>
+    <span class="badge">Updated: May 2026</span>
+    <span class="badge">Open source · contribute on GitHub</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#how-to-use">How to use</a>
+  <a href="#tech-econ">Tech-company Economist teams</a>
+  <a href="#applied-ml">Applied ML / DS</a>
+  <a href="#ai-labs">AI labs</a>
+  <a href="#policy">AI policy &amp; safety</a>
+  <a href="#quant">Quant &amp; finance ML</a>
+  <a href="#fellowships">Fellowships &amp; residencies</a>
+  <a href="#government">Government &amp; federal</a>
+  <a href="#boards">General job boards</a>
+  <a href="#weekly">Weekly routine</a>
+</nav>
+
+<section id="how-to-use">
+  <h2>How to use this page</h2>
+  <p class="lede">
+    The single highest-leverage thing for an Econ + DS grad student going into AI is to
+    <strong>not pick one lane prematurely</strong>. The roles below cluster into five buckets — apply
+    across at least three. Treat this page as your Friday-morning checklist.
+  </p>
+  <div class="pill-row">
+    <a class="pill" href="#tech-econ">1 · Tech-company Economist teams (your <em>natural fit</em>)</a>
+    <a class="pill" href="#applied-ml">2 · Applied ML / DS</a>
+    <a class="pill" href="#policy">3 · AI policy &amp; safety (econ is rare here — leverage)</a>
+    <a class="pill" href="#quant">4 · Quant ML</a>
+    <a class="pill" href="#fellowships">5 · Fellowships &amp; residencies</a>
+  </div>
+  <div class="note">
+    <strong>Why these five?</strong> Tech-econ teams hire economists explicitly. Applied ML pays well
+    and your DS skills already match. AI policy &amp; safety orgs <em>desperately</em> want people
+    with quantitative-economics training — most ML-PhDs don't have it. Quant funds love econometrics.
+    Fellowships are how grad students get inside frontier labs without a publication record.
+  </div>
+</section>
+
+<section id="tech-econ">
+  <h2>Tech-company Economist teams</h2>
+  <p class="lede">
+    These teams hire economists by name (titles like <em>Applied Scientist – Economics</em>,
+    <em>Research Scientist – Economics</em>, <em>Economist Intern</em>). Best fit for your background.
+    Most also run a structured PhD-intern pipeline.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">Amazon Economics <span class="tag hot">strong intern pipeline</span></div>
+      <div class="desc">The largest in-industry economics team. Hires Econ PhDs / MS into Applied Scientist – Economics.</div>
+      <div class="links">
+        <a href="https://amazon.jobs/en/teams/economics" target="_blank" rel="noopener">Team page</a>
+        <a href="https://amazon.jobs/en/search?base_query=economist&loc_query=United+States" target="_blank" rel="noopener">Open roles</a>
+        <a href="https://amazon.jobs/en/search?base_query=economist+intern&loc_query=United+States" target="_blank" rel="noopener">Internships</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Microsoft – Office of the Chief Economist</div>
+      <div class="desc">Causal inference, AI &amp; productivity research, EconML. Strong for grad students.</div>
+      <div class="links">
+        <a href="https://www.microsoft.com/en-us/research/group/office-of-the-chief-economist-oce/" target="_blank" rel="noopener">OCE</a>
+        <a href="https://jobs.careers.microsoft.com/global/en/search?q=economist&lc=United%20States" target="_blank" rel="noopener">Open roles</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Uber – Marketplace / Economics</div>
+      <div class="desc">Marketplace economics, dynamic pricing, causal inference. Recruits PhD interns.</div>
+      <div class="links">
+        <a href="https://www.uber.com/us/en/careers/list/?department=Data%20Science" target="_blank" rel="noopener">Data Science roles</a>
+        <a href="https://www.uber.com/us/en/careers/list/?query=economist" target="_blank" rel="noopener">Economist search</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Airbnb – Economics</div>
+      <div class="desc">Hiring slowed but still active for senior + intern. Strong causal-inference team.</div>
+      <div class="links">
+        <a href="https://careers.airbnb.com/positions/?_search=economist" target="_blank" rel="noopener">Economist search</a>
+        <a href="https://careers.airbnb.com/positions/?_search=data+science" target="_blank" rel="noopener">Data Science</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Meta – Core Data Science / Research Scientist (Econ)</div>
+      <div class="desc">Hires research scientists with PhDs in Econ, Stats, CS. Big AI productivity push.</div>
+      <div class="links">
+        <a href="https://www.metacareers.com/jobs?q=research%20scientist%20economics" target="_blank" rel="noopener">RS Econ</a>
+        <a href="https://www.metacareers.com/jobs?q=core%20data%20science" target="_blank" rel="noopener">Core DS</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Netflix – Economics &amp; Data Science</div>
+      <div class="desc">Tight team, high bar, but loves econ + experimentation backgrounds.</div>
+      <div class="links">
+        <a href="https://jobs.netflix.com/search?q=economist" target="_blank" rel="noopener">Economist</a>
+        <a href="https://jobs.netflix.com/search?q=data%20science" target="_blank" rel="noopener">Data Science</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">DoorDash – Strategy &amp; Ops Data Science / Economics</div>
+      <div class="desc">Marketplace pricing &amp; supply-demand modelling. Active econ recruiting.</div>
+      <div class="links">
+        <a href="https://careers.doordash.com/?search=economist" target="_blank" rel="noopener">Economist</a>
+        <a href="https://careers.doordash.com/?search=data%20scientist" target="_blank" rel="noopener">DS roles</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Lyft – Marketplace</div>
+      <div class="desc">Smaller but high-density econ team. Pricing, incentives, dispatch.</div>
+      <div class="links">
+        <a href="https://www.lyft.com/careers#search" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Stripe – Data Science</div>
+      <div class="desc">Heavy on quasi-experimental causal inference. Strong econ-PhD pipeline.</div>
+      <div class="links">
+        <a href="https://stripe.com/jobs/search?query=data+science" target="_blank" rel="noopener">DS roles</a>
+        <a href="https://stripe.com/jobs/search?query=economist" target="_blank" rel="noopener">Economist</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Spotify – Insights / Economics</div>
+      <div class="desc">User-economics, marketplace, pricing experiments.</div>
+      <div class="links">
+        <a href="https://www.lifeatspotify.com/jobs?l=united-states&c=research-data" target="_blank" rel="noopener">Research &amp; Data</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Zillow – Research / Economics</div>
+      <div class="desc">Housing economics + ML. The classic econ-DS hybrid shop.</div>
+      <div class="links">
+        <a href="https://www.zillow.com/careers/openings/?keyword=economist" target="_blank" rel="noopener">Economist</a>
+        <a href="https://www.zillow.com/careers/openings/?keyword=data%20scientist" target="_blank" rel="noopener">DS</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">eBay / Instacart / TripAdvisor</div>
+      <div class="desc">Smaller marketplace-economics teams; less visible but solid for new grads.</div>
+      <div class="links">
+        <a href="https://careers.ebayinc.com/us/en/search-results?keywords=economist" target="_blank" rel="noopener">eBay</a>
+        <a href="https://instacart.careers/current-openings/?search=data+scientist" target="_blank" rel="noopener">Instacart</a>
+        <a href="https://careers.tripadvisor.com/search-jobs?keyword=data" target="_blank" rel="noopener">TripAdvisor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="applied-ml">
+  <h2>Applied ML / Data Science (general)</h2>
+  <p class="lede">Pre-filtered searches across the major boards for entry / associate-level applied ML &amp; DS roles in the US.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">LinkedIn — entry/associate, US</div>
+      <div class="desc">Most signal per minute. Use the entry &amp; associate experience filter.</div>
+      <div class="links">
+        <a href="https://www.linkedin.com/jobs/search/?keywords=Data%20Scientist&location=United%20States&f_E=2%2C3" target="_blank" rel="noopener">Data Scientist</a>
+        <a href="https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=United%20States&f_E=2%2C3" target="_blank" rel="noopener">ML Engineer</a>
+        <a href="https://www.linkedin.com/jobs/search/?keywords=Applied%20Scientist&location=United%20States&f_E=2%2C3" target="_blank" rel="noopener">Applied Scientist</a>
+        <a href="https://www.linkedin.com/jobs/search/?keywords=Research%20Engineer%20AI&location=United%20States&f_E=2%2C3" target="_blank" rel="noopener">Research Eng</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Indeed — last 14 days, US</div>
+      <div class="desc">Better for non-tech employers (banks, healthcare, consulting).</div>
+      <div class="links">
+        <a href="https://www.indeed.com/jobs?q=data+scientist+economics&l=United+States&fromage=14" target="_blank" rel="noopener">DS + Econ</a>
+        <a href="https://www.indeed.com/jobs?q=machine+learning&l=United+States&fromage=14" target="_blank" rel="noopener">ML</a>
+        <a href="https://www.indeed.com/jobs?q=applied+scientist&l=United+States&fromage=14" target="_blank" rel="noopener">Applied Scientist</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">ai-jobs.net</div>
+      <div class="desc">AI-only board, smaller volume, high relevance. Filter to US.</div>
+      <div class="links">
+        <a href="https://ai-jobs.net/?reg=2" target="_blank" rel="noopener">All US AI jobs</a>
+        <a href="https://ai-jobs.net/?reg=2&cat=2" target="_blank" rel="noopener">Data Science</a>
+        <a href="https://ai-jobs.net/?reg=2&cat=4" target="_blank" rel="noopener">ML Engineer</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">BuiltIn</div>
+      <div class="desc">Strong for startup/scale-up DS &amp; ML. Has explicit "AI/ML" filter.</div>
+      <div class="links">
+        <a href="https://builtin.com/jobs/data-analytics-machine-learning" target="_blank" rel="noopener">Data + ML</a>
+        <a href="https://builtin.com/jobs/data-analytics-machine-learning/entry-level" target="_blank" rel="noopener">Entry-level</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Wellfound (ex AngelList)</div>
+      <div class="desc">Pre-seed → Series C startups. Apply once, get matched.</div>
+      <div class="links">
+        <a href="https://wellfound.com/role/r/data-scientist" target="_blank" rel="noopener">Data Scientist</a>
+        <a href="https://wellfound.com/role/r/machine-learning-engineer" target="_blank" rel="noopener">ML Engineer</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Otta / Welcome to the Jungle</div>
+      <div class="desc">Curated, anti-spam. Best UX of any board. Set filter to US.</div>
+      <div class="links">
+        <a href="https://app.otta.com/jobs/theme/data-and-machine-learning" target="_blank" rel="noopener">Data &amp; ML</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai-labs">
+  <h2>Frontier AI labs</h2>
+  <p class="lede">Direct career pages. Most have intern / residency tracks specifically for grad students — see also <a href="#fellowships">Fellowships</a>.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">Anthropic <span class="tag hot">hiring heavily</span></div>
+      <div class="desc">Strong policy, alignment, and applied teams. Hires Econ-leaning researchers for societal-impacts.</div>
+      <div class="links">
+        <a href="https://www.anthropic.com/jobs" target="_blank" rel="noopener">All roles</a>
+        <a href="https://www.anthropic.com/jobs?team=research" target="_blank" rel="noopener">Research</a>
+        <a href="https://www.anthropic.com/jobs?team=policy" target="_blank" rel="noopener">Policy</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">OpenAI</div>
+      <div class="desc">Has a Residency program for non-traditional ML backgrounds — econ / physics / stats welcome.</div>
+      <div class="links">
+        <a href="https://openai.com/careers/search/" target="_blank" rel="noopener">All roles</a>
+        <a href="https://openai.com/residency/" target="_blank" rel="noopener">Residency</a>
+        <a href="https://openai.com/careers/search/?team=Policy%20Research" target="_blank" rel="noopener">Policy Research</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Google DeepMind / Google Research</div>
+      <div class="desc">Includes the Economics &amp; Algorithms group. Strong PhD intern pipeline.</div>
+      <div class="links">
+        <a href="https://www.google.com/about/careers/applications/jobs/results/?q=research" target="_blank" rel="noopener">Research roles</a>
+        <a href="https://research.google/careers/" target="_blank" rel="noopener">Google Research</a>
+        <a href="https://www.deepmind.com/careers" target="_blank" rel="noopener">DeepMind</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Microsoft Research</div>
+      <div class="desc">Has economists in residence. Strong PhD intern pipeline (apply Sept–Nov).</div>
+      <div class="links">
+        <a href="https://www.microsoft.com/en-us/research/careers/" target="_blank" rel="noopener">All MSR roles</a>
+        <a href="https://jobs.careers.microsoft.com/global/en/search?q=research%20intern&lc=United%20States" target="_blank" rel="noopener">Research interns</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Meta AI / FAIR</div>
+      <div class="desc">Research Scientist roles for PhDs. Several econ-adjacent posts on welfare/markets.</div>
+      <div class="links">
+        <a href="https://www.metacareers.com/jobs?q=research%20scientist%20AI" target="_blank" rel="noopener">RS – AI</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Apple AI/ML</div>
+      <div class="desc">Less open about econ hiring but has Apple Scholars fellowship.</div>
+      <div class="links">
+        <a href="https://jobs.apple.com/en-us/search?team=machine-learning-and-ai-MLAI" target="_blank" rel="noopener">All ML/AI</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">NVIDIA Research</div>
+      <div class="desc">Hires research interns; check Applied Deep Learning Research.</div>
+      <div class="links">
+        <a href="https://www.nvidia.com/en-us/about-nvidia/careers/" target="_blank" rel="noopener">All roles</a>
+        <a href="https://research.nvidia.com/" target="_blank" rel="noopener">NVIDIA Research</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Cohere</div>
+      <div class="desc">Smaller, less competitive than the big three. Open to non-traditional CV.</div>
+      <div class="links">
+        <a href="https://cohere.com/careers" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">xAI</div>
+      <div class="desc">Aggressive hiring, US-based.</div>
+      <div class="links">
+        <a href="https://x.ai/careers" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Mistral / Adept / Character.AI</div>
+      <div class="desc">Mid-sized labs. Less competition; some hire grad-student interns.</div>
+      <div class="links">
+        <a href="https://mistral.ai/careers/" target="_blank" rel="noopener">Mistral</a>
+        <a href="https://www.adept.ai/careers" target="_blank" rel="noopener">Adept</a>
+        <a href="https://character.ai/careers" target="_blank" rel="noopener">Character.AI</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="policy">
+  <h2>AI policy, safety &amp; governance <span class="tag policy">leverage your econ</span></h2>
+  <p class="lede">
+    These orgs explicitly value quantitative-economics training. Most ML PhDs can't do
+    welfare analysis, market design, or compute economics — you can. <strong>Apply broadly
+    here</strong> — funded grad fellowships are common.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">80,000 Hours job board <span class="tag policy">aggregator</span></div>
+      <div class="desc">The single best aggregator for AI policy / safety / governance roles.</div>
+      <div class="links">
+        <a href="https://jobs.80000hours.org/?refinementList%5BlocationCountry%5D%5B0%5D=United%20States" target="_blank" rel="noopener">US roles</a>
+        <a href="https://jobs.80000hours.org/?refinementList%5Btags_area%5D%5B0%5D=AI%20governance%20%26%20policy" target="_blank" rel="noopener">AI gov &amp; policy</a>
+        <a href="https://jobs.80000hours.org/?refinementList%5Btags_area%5D%5B0%5D=AI%20safety%20technical%20research" target="_blank" rel="noopener">AI safety research</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Epoch AI <span class="tag hot">econ-of-AI</span></div>
+      <div class="desc">Compute, scaling, and economics of AI. Tailor-made for your background.</div>
+      <div class="links">
+        <a href="https://epochai.org/careers" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">GovAI (Centre for the Governance of AI)</div>
+      <div class="desc">Oxford-based but US-friendly. Runs a fellowship for early-career researchers.</div>
+      <div class="links">
+        <a href="https://www.governance.ai/opportunities" target="_blank" rel="noopener">Opportunities</a>
+        <a href="https://www.governance.ai/fellowships" target="_blank" rel="noopener">Fellowships</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">RAND Corporation</div>
+      <div class="desc">Has a serious AI-policy practice. Hires economists into TASP / TPS programs.</div>
+      <div class="links">
+        <a href="https://www.rand.org/jobs.html" target="_blank" rel="noopener">All roles</a>
+        <a href="https://www.rand.org/jobs/students-postdocs.html" target="_blank" rel="noopener">Students &amp; postdocs</a>
+        <a href="https://www.rand.org/jobs/technology-security-policy.html" target="_blank" rel="noopener">TASP fellowship</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">CSET (Georgetown)</div>
+      <div class="desc">Center for Security &amp; Emerging Technology. Strong econ + AI compute work.</div>
+      <div class="links">
+        <a href="https://cset.georgetown.edu/careers/" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Brookings — AI &amp; Emerging Tech</div>
+      <div class="desc">Policy think-tank. Research-assistant roles for grad students.</div>
+      <div class="links">
+        <a href="https://www.brookings.edu/careers/" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Open Philanthropy</div>
+      <div class="desc">Funds AI safety work + hires program associates. Loves econ training.</div>
+      <div class="links">
+        <a href="https://www.openphilanthropy.org/careers/" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">METR</div>
+      <div class="desc">Model Evaluation &amp; Threat Research. Empirical evals of frontier models.</div>
+      <div class="links">
+        <a href="https://metr.org/hiring" target="_blank" rel="noopener">Hiring</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Apollo Research / Redwood Research</div>
+      <div class="desc">Independent technical-safety labs. Run residency-style programs.</div>
+      <div class="links">
+        <a href="https://www.apolloresearch.ai/careers" target="_blank" rel="noopener">Apollo</a>
+        <a href="https://www.redwoodresearch.org/careers" target="_blank" rel="noopener">Redwood</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Anthropic Policy / OpenAI Policy</div>
+      <div class="desc">Both lab policy teams hire economics-trained researchers.</div>
+      <div class="links">
+        <a href="https://www.anthropic.com/jobs?team=policy" target="_blank" rel="noopener">Anthropic Policy</a>
+        <a href="https://openai.com/careers/search/?team=Policy%20Research" target="_blank" rel="noopener">OpenAI Policy</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quant">
+  <h2>Quant &amp; finance ML</h2>
+  <p class="lede">
+    Most quant funds hire econometrics-strong candidates. New-grad full-time + summer-analyst
+    pipelines are large and well-defined. Apply early — many close in Sept–Oct.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">Two Sigma</div>
+      <div class="desc">PhD &amp; new-grad pipelines for QR / ML researcher.</div>
+      <div class="links">
+        <a href="https://careers.twosigma.com/careers/SearchJobs/?3_38_3=15144" target="_blank" rel="noopener">All roles</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Citadel / Citadel Securities</div>
+      <div class="desc">Top comp; structured intern + new-grad.</div>
+      <div class="links">
+        <a href="https://www.citadel.com/careers/open-opportunities/" target="_blank" rel="noopener">Citadel</a>
+        <a href="https://www.citadelsecurities.com/careers/open-opportunities/" target="_blank" rel="noopener">Citadel Securities</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Jane Street</div>
+      <div class="desc">QR + Research roles take econ/stats grads. Great for new grads.</div>
+      <div class="links">
+        <a href="https://www.janestreet.com/join-jane-street/open-roles/" target="_blank" rel="noopener">Open roles</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">D. E. Shaw</div>
+      <div class="desc">Quant Analyst / Research interns. Heavy on stats &amp; ML.</div>
+      <div class="links">
+        <a href="https://www.deshaw.com/careers" target="_blank" rel="noopener">Careers</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Hudson River Trading / Jump Trading</div>
+      <div class="desc">HFT shops; ML researchers welcome.</div>
+      <div class="links">
+        <a href="https://www.hudsonrivertrading.com/careers/" target="_blank" rel="noopener">HRT</a>
+        <a href="https://www.jumptrading.com/careers/" target="_blank" rel="noopener">Jump</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">AQR / WorldQuant / Bridgewater</div>
+      <div class="desc">Asset-management quant shops; econometrics-friendly.</div>
+      <div class="links">
+        <a href="https://www.aqr.com/About-Us/Careers" target="_blank" rel="noopener">AQR</a>
+        <a href="https://www.worldquant.com/career-listing/" target="_blank" rel="noopener">WorldQuant</a>
+        <a href="https://www.bridgewater.com/careers" target="_blank" rel="noopener">Bridgewater</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fellowships">
+  <h2>Fellowships &amp; residencies <span class="tag fellow">grad-student tier</span></h2>
+  <p class="lede">
+    These are how grad students with non-traditional ML CVs get inside frontier labs and
+    policy orgs. Most are fully funded.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">OpenAI Residency</div>
+      <div class="desc">6-month paid program for non-traditional ML backgrounds (incl. econ &amp; physics).</div>
+      <div class="links">
+        <a href="https://openai.com/residency/" target="_blank" rel="noopener">Residency</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Anthropic Fellows</div>
+      <div class="desc">Time-bounded paid research collaboration; multiple cohorts/year.</div>
+      <div class="links">
+        <a href="https://www.anthropic.com/jobs?search=fellow" target="_blank" rel="noopener">Fellow roles</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Microsoft Research PhD Fellowship</div>
+      <div class="desc">2-year fellowship. Apply in your 2nd–3rd year of PhD.</div>
+      <div class="links">
+        <a href="https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/" target="_blank" rel="noopener">Apply</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Google PhD Fellowship</div>
+      <div class="desc">Annual; covers tuition + stipend; mentor at Google Research.</div>
+      <div class="links">
+        <a href="https://research.google/outreach/phd-fellowship/" target="_blank" rel="noopener">Program</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Meta PhD Research Fellowship</div>
+      <div class="desc">Annual award incl. tuition + stipend; mentor at Meta AI / FAIR.</div>
+      <div class="links">
+        <a href="https://research.facebook.com/fellowship/" target="_blank" rel="noopener">Program</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Apple Scholars in AI/ML</div>
+      <div class="desc">PhD funding + Apple research mentor.</div>
+      <div class="links">
+        <a href="https://machinelearning.apple.com/updates/apple-scholars-aiml-2024" target="_blank" rel="noopener">Program</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">NSF GRFP</div>
+      <div class="desc">If you're early in PhD: 3-year fully-funded fellowship. Deadlines in October.</div>
+      <div class="links">
+        <a href="https://www.nsfgrfp.org/" target="_blank" rel="noopener">NSF GRFP</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Vitalik Buterin PhD Fellowship in AI Existential Safety</div>
+      <div class="desc">Funds PhDs working on AI safety. Run by Future of Life Institute.</div>
+      <div class="links">
+        <a href="https://futureoflife.org/our-work/grant-programs/vitalik-buterin-phd-fellowship/" target="_blank" rel="noopener">Apply</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">MATS — ML Alignment &amp; Theory Scholars</div>
+      <div class="desc">Berkeley-based research program for aspiring AI-safety researchers. Multiple cohorts.</div>
+      <div class="links">
+        <a href="https://www.matsprogram.org/" target="_blank" rel="noopener">MATS</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">ASTRA Fellowship (Constellation)</div>
+      <div class="desc">Berkeley AI-safety research fellowship.</div>
+      <div class="links">
+        <a href="https://www.constellation.org/programs/astra" target="_blank" rel="noopener">ASTRA</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">RAND TASP / TPS</div>
+      <div class="desc">2-year funded fellowships for AI-policy &amp; technology-policy research.</div>
+      <div class="links">
+        <a href="https://www.rand.org/jobs/technology-security-policy.html" target="_blank" rel="noopener">TASP</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">AAAS S&amp;T Policy Fellowships</div>
+      <div class="desc">1-year placements in Congress / federal agencies. Great for econ + AI policy.</div>
+      <div class="links">
+        <a href="https://www.aaas.org/programs/science-technology-policy-fellowships" target="_blank" rel="noopener">AAAS STPF</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">TechCongress</div>
+      <div class="desc">Places technologists into Congressional offices for 1 year.</div>
+      <div class="links">
+        <a href="https://www.techcongress.io/apply" target="_blank" rel="noopener">Apply</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="government">
+  <h2>Government &amp; federal</h2>
+  <p class="lede">Underrated for an econ + DS profile. Pay is lower than tech but mission-relevant and security-clearance-friendly.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">USAJobs — Data Scientist (Series 1560)</div>
+      <div class="desc">Federal data-scientist series. Filter for "open to public", grade GS-9 / GS-11.</div>
+      <div class="links">
+        <a href="https://www.usajobs.gov/Search/Results?j=1560&p=1" target="_blank" rel="noopener">Series 1560</a>
+        <a href="https://www.usajobs.gov/Search/Results?k=machine+learning&p=1" target="_blank" rel="noopener">ML keyword</a>
+        <a href="https://www.usajobs.gov/Search/Results?k=artificial+intelligence&p=1" target="_blank" rel="noopener">AI keyword</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Federal Reserve Board / regional Feds</div>
+      <div class="desc">RA roles for econ/DS undergrads &amp; grads; ladder into PhD.</div>
+      <div class="links">
+        <a href="https://www.federalreserve.gov/careers-and-internships.htm" target="_blank" rel="noopener">FRB</a>
+        <a href="https://www.newyorkfed.org/careers" target="_blank" rel="noopener">NY Fed</a>
+        <a href="https://www.frbsf.org/careers/" target="_blank" rel="noopener">SF Fed</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">Treasury — Office of Financial Research</div>
+      <div class="desc">Quantitative finance + econometrics in the federal government.</div>
+      <div class="links">
+        <a href="https://www.financialresearch.gov/careers/" target="_blank" rel="noopener">OFR</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">18F / TTS / USDS</div>
+      <div class="desc">Tech-in-government. DS &amp; ML roles.</div>
+      <div class="links">
+        <a href="https://join.tts.gsa.gov/" target="_blank" rel="noopener">TTS join</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">NIST AI Safety Institute</div>
+      <div class="desc">Newish — direct AI-safety arm of the federal government.</div>
+      <div class="links">
+        <a href="https://www.nist.gov/aisi" target="_blank" rel="noopener">AISI</a>
+        <a href="https://www.usajobs.gov/Search/Results?a=CM00&k=AI" target="_blank" rel="noopener">NIST USAJobs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="boards">
+  <h2>General job-board catch-alls</h2>
+  <p class="lede">Use these weekly to surface anything missed by the company-specific links above.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="title">Levels.fyi</div>
+      <div class="desc">For comp transparency on offers. Cross-reference once you have an offer.</div>
+      <div class="links"><a href="https://www.levels.fyi/jobs" target="_blank" rel="noopener">Jobs</a></div>
+    </div>
+    <div class="card">
+      <div class="title">Y Combinator Work at a Startup</div>
+      <div class="desc">YC-backed companies. One application, many startups.</div>
+      <div class="links"><a href="https://www.workatastartup.com/jobs?role=ml&demographic=any&location=USA" target="_blank" rel="noopener">ML in US</a></div>
+    </div>
+    <div class="card">
+      <div class="title">EconJobMarket</div>
+      <div class="desc">If you want academic / research-org tracks.</div>
+      <div class="links"><a href="https://econjobmarket.org/positions" target="_blank" rel="noopener">Positions</a></div>
+    </div>
+    <div class="card">
+      <div class="title">NBER &amp; SSRN — research-assistant boards</div>
+      <div class="desc">Faculty post pre-doc RA roles here. Strong stepping-stone for econ-PhD-bound students.</div>
+      <div class="links"><a href="https://www.nber.org/career-resources/research-assistant-positions-non-nber-listings" target="_blank" rel="noopener">NBER pre-docs</a></div>
+    </div>
+    <div class="card">
+      <div class="title">Hacker News "Who is hiring?"</div>
+      <div class="desc">Monthly thread (1st of the month). Surprising number of AI-startup roles.</div>
+      <div class="links"><a href="https://news.ycombinator.com/submitted?id=whoishiring" target="_blank" rel="noopener">Threads</a></div>
+    </div>
+    <div class="card">
+      <div class="title">Handshake</div>
+      <div class="desc">Use through your university — has many employer-curated grad roles.</div>
+      <div class="links"><a href="https://joinhandshake.com/" target="_blank" rel="noopener">Login</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="weekly">
+  <h2>Suggested Friday-morning routine (30 min)</h2>
+  <p class="lede">Don't spend hours scrolling. Run through this list in order, every Friday.</p>
+  <ol style="color: var(--muted); line-height: 1.8;">
+    <li><a href="#tech-econ">Tech-econ teams</a> — open the 4 highest-priority cards (Amazon, Microsoft OCE, Uber, Stripe) and apply to anything new.</li>
+    <li><a href="#policy">80,000 Hours US filter</a> — scan for AI-policy roles posted this week.</li>
+    <li><a href="https://www.linkedin.com/jobs/search/?keywords=Applied%20Scientist%20Economics&location=United%20States&f_E=2%2C3&f_TPR=r604800" target="_blank" rel="noopener">LinkedIn — last 7 days, "Applied Scientist Economics"</a></li>
+    <li><a href="https://ai-jobs.net/?reg=2" target="_blank" rel="noopener">ai-jobs.net — US</a> — scan first page only.</li>
+    <li>Pick <strong>one</strong> <a href="#fellowships">fellowship/residency</a> per month to draft an application for. Don't apply to all of them blindly.</li>
+  </ol>
+  <div class="note">
+    <strong>Want this automated?</strong> v2 of this repo will add a GitHub Actions cron that scrapes
+    select boards nightly &amp; commits a JSON of new postings. Open an issue if you want it sooner.
+  </div>
+</section>
+
+<footer>
+  <span>Source &amp; contributions: <a href="https://github.com/hw6476ym/ai-econ-ds-jobs">github.com/hw6476ym/ai-econ-ds-jobs</a></span>
+  <span>Curated for one person — your mileage will vary. PRs welcome.</span>
+</footer>
+
+</div>
+</body>
+</html>
